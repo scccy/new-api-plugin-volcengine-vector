@@ -1,0 +1,35 @@
+{
+  "indexVersion": 1,
+  "name": "scccy new-api plugins",
+  "plugins": [
+    {
+      "key": "scccy_volcengine_vector",
+      "name": "Volcengine Vector",
+      "description": {
+        "en": "Volcengine Ark text, multimodal and rerank models behind the OpenAI embedding and rerank paths",
+        "zh": "通过 OpenAI 向量与重排接口调用火山方舟的文本、多模态向量和重排模型"
+      },
+      "author": { "login": "scccy", "url": "https://github.com/scccy" },
+      "repo": "https://github.com/scccy/new-api-plugin-volcengine-vector",
+      "website": "https://github.com/scccy/new-api-plugin-volcengine-vector",
+      "models": [
+        "doubao-embedding-text-240515",
+        "doubao-embedding-large-text-240915",
+        "doubao-embedding-large-text-250515",
+        "doubao-embedding-vision",
+        "doubao-embedding-vision-250615",
+        "doubao-embedding-vision-251215",
+        "doubao-rerank-250615"
+      ],
+      "latest": "1.1.0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "path": "plugins/scccy_volcengine_vector/1.1.0/plugin.js",
+          "sha256": "4cb867c71141c8f7a51fce16d5574c1beb7c3ed1a36c9f3296b894824be30f99",
+          "kind": "task"
+        }
+      ]
+    }
+  ]
+}
